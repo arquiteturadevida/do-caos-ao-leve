@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sessão Do Caos ao Leve com Marina Rondon: em 60 minutos, o mapa do que está na sua mesa, o essencial escolhido e uma semana possível.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sessão Do Caos ao Leve · Marina Rondon">
+<meta property="og:description" content="Para quando o caos aperta e você precisa de estrutura agora. 60 minutos, individual e online.">
+<meta property="og:image" content="https://arquiteturadevida.github.io/do-caos-ao-leve/marina-caos.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="catavento-caos.png">
+<title>Sessão Do Caos ao Leve · Marina Rondon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Do Caos ao Leve: mesma paleta da Arquitetura de Vida, com o rosa à frente e o laranja de acento.
+   Página enxuta para uma sessão de urgência: o quê, para quem, com o que sai, prova, oferta. */
+:root{
+  --creme:#F5EBDD; --papel:#FFFBF5; --bege:#E6D8C5;
+  --cinza:#7A6D5A; --rosa:#CC0447; --vibra:#FF572F; --laranja:#E8631F; --amarelo:#FF8D22;
+  --tinta:#2E2A27; --branco:#fff;
+  --f-t:"Montserrat","Arial Black",system-ui,sans-serif; --f-x:"Lato","Helvetica Neue",Arial,sans-serif;
+  --grad:linear-gradient(100deg,var(--laranja),var(--vibra) 45%,var(--rosa));
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--tinta);font:18px/1.6 var(--f-x);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--rosa)}
+p{margin:0}
+h1,h2,h3{font-family:var(--f-t);margin:0;text-wrap:balance}
+.faixa{padding:clamp(48px,8vw,88px) max(16px,4vw)}
+.miolo{max-width:1080px;margin-inline:auto}
+.papel{background:var(--papel)}
+.olho{font-family:var(--f-t);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--laranja);margin:0 0 12px}
+h2{font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.02;font-size:clamp(30px,4.8vw,50px);color:var(--rosa)}
+.marca{background:linear-gradient(90deg,rgba(255,141,34,.75),rgba(255,141,34,.12)) 0 82%/100% .36em no-repeat;padding-inline:.05em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:16px 30px;border-radius:999px;background:var(--grad);color:var(--branco);font-family:var(--f-t);font-weight:800;font-size:16px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;box-shadow:0 10px 24px -12px rgba(204,4,71,.7);transition:transform .15s}
+.btn:hover{transform:translateY(-1px);color:var(--branco)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+
+/* Topo */
+.topo{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1080px;margin-inline:auto;padding:18px max(16px,4vw) 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cinza);font-size:16px;line-height:1.1}
+.logo img{width:38px}
+.topo .btn{min-height:44px;padding:10px 18px;font-size:13px}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,60px);align-items:center;max-width:1080px;margin-inline:auto;padding:clamp(24px,4vw,48px) max(16px,4vw) clamp(48px,7vw,80px)}
+.tag{font-family:var(--f-t);font-weight:800;font-size:clamp(14px,1.6vw,16px);letter-spacing:.06em;text-transform:uppercase;color:var(--cinza);margin-bottom:14px}
+.hero h1{font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:.92;font-size:clamp(46px,8vw,92px);color:var(--rosa)}
+.hero h1 span{color:var(--laranja)}
+.slogan{margin-top:18px;font-family:var(--f-t);font-weight:800;font-size:clamp(19px,2.4vw,24px);line-height:1.25;color:var(--tinta)}
+.lead{margin-top:14px;font-size:clamp(17px,2vw,19px);max-width:58ch}
+.para{margin-top:12px;font-weight:700;color:var(--rosa)}
+.fichas{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.fichas li{font-size:14px;font-weight:700;background:var(--papel);border:1px solid var(--bege);padding:6px 13px;border-radius:999px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px}
+.selo{font-size:15px;color:var(--cinza)}
+.selo b{color:var(--rosa)}
+.foto{position:relative;justify-self:center;width:min(100%,380px)}
+.foto img{width:100%;aspect-ratio:348/520;object-fit:cover;object-position:50% 40%;border-radius:6px}
+.foto::before{content:"";position:absolute;inset:auto -16px -16px 16px;height:55%;background:var(--grad);opacity:.9;z-index:-1;border-radius:6px}
+
+/* Caos */
+.tres-linhas{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tres-linhas li{background:var(--branco);border-radius:14px;padding:20px 22px;font-size:17px;font-weight:700;line-height:1.4}
+.tres-linhas li::before{content:"";display:block;width:28px;height:4px;border-radius:2px;background:var(--grad);margin-bottom:12px}
+
+/* Sessão */
+.momentos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.momento{background:var(--creme);border-radius:14px;padding:22px}
+.momento h3{font-weight:900;font-size:20px;color:var(--laranja);text-transform:uppercase;letter-spacing:-.01em}
+.momento p{margin-top:6px;font-size:16px;color:var(--cinza)}
+.sai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin-top:40px;align-items:center}
+.sai h3{font-weight:900;font-size:22px;text-transform:uppercase;color:var(--rosa)}
+.checks{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.checks li{display:flex;gap:12px;font-size:18px}
+.checks li::before{content:"✓";font-weight:900;color:var(--rosa)}
+.material{background:var(--grad);color:var(--branco);border-radius:16px;padding:24px 26px;font-size:18px}
+.material b{display:block;font-family:var(--f-t);font-weight:900;font-size:clamp(22px,2.8vw,28px);text-transform:uppercase;line-height:1.1;margin-bottom:6px}
+
+/* Prova */
+.numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.num{border-top:3px solid var(--laranja);padding-top:12px}
+.num strong{display:block;font-family:var(--f-t);font-weight:900;font-size:clamp(34px,5vw,52px);line-height:1;color:var(--laranja);font-variant-numeric:tabular-nums}
+.num span{font-size:16px;color:var(--cinza)}
+.fonte{margin-top:12px;font-size:14px;color:var(--cinza)}
+.depos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.depo{margin:0;background:var(--branco);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.depo blockquote{margin:0;font-size:17px;line-height:1.55}
+.depo figcaption{font-family:var(--f-t);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--rosa)}
+
+/* Oferta */
+.oferta-faixa{background:var(--grad);color:var(--branco)}
+.oferta-faixa h2{color:var(--branco)}
+.oferta-faixa .olho{color:var(--branco);opacity:.9}
+.oferta{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px;margin-top:28px}
+.preco{background:var(--papel);color:var(--tinta);border-radius:20px;padding:clamp(24px,4vw,36px)}
+.de{color:var(--cinza);text-decoration:line-through}
+.valor{font-family:var(--f-t);font-weight:900;font-size:clamp(44px,6vw,60px);line-height:1.05;color:var(--rosa);letter-spacing:-.03em}
+.valor small{font-size:18px;font-weight:800;color:var(--tinta);letter-spacing:0}
+.preco .obs{margin-top:6px;font-size:15px;color:var(--cinza)}
+.preco .btn{width:100%;margin-top:22px}
+.mentoria{margin-top:16px;font-weight:700;font-size:16px;color:var(--rosa)}
+.passos{border-radius:20px;border:2px solid rgba(255,255,255,.55);padding:clamp(24px,4vw,36px)}
+.passos h3{font-weight:900;font-size:20px;text-transform:uppercase}
+.passos ol{margin:14px 0 0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:17px}
+.passos .site{margin-top:18px;font-size:16px}
+.passos a{color:var(--branco)}
+
+/* Fecho */
+.fecho{text-align:center}
+.fecho h2{font-size:clamp(28px,4.2vw,44px)}
+.fecho h2 em{font-style:normal;color:var(--laranja)}
+.fecho .cta{justify-content:center}
+.assina{margin-top:22px;font-style:italic;color:var(--cinza)}
+.rodape{text-align:center;font-size:14px;color:var(--cinza);padding:24px 16px 32px;border-top:1px solid var(--bege);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px}
+.rodape a{color:var(--cinza)}
+
+@media (max-width:860px){
+  .hero,.sai,.oferta{grid-template-columns:minmax(0,1fr)}
+  .foto{order:-1;width:min(76%,300px)}
+  .tres-linhas,.momentos,.depos{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .numeros{grid-template-columns:minmax(0,1fr)}
+  .topo .logo span{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.ponte{margin-top:20px;font-size:15px;color:var(--cinza)}
+.depos.dois{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:860px){.depos.dois{grid-template-columns:minmax(0,1fr)}}
+.pergunta{margin-top:28px;font-family:var(--f-t);font-weight:800;font-size:clamp(19px,2.4vw,24px);line-height:1.3;color:var(--tinta);max-width:40ch}
+.frase{margin-top:14px;font-family:var(--f-t);font-weight:800;font-size:clamp(18px,2.2vw,22px);line-height:1.3;color:var(--laranja);max-width:44ch}
+.sai h3{font-size:20px}
+.checks b{color:var(--rosa)}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <a class="logo" href="#inicio"><img src="catavento-caos.png" alt=""><span>do caos<br>ao leve</span></a>
+  <a class="btn" href="#oferta">Quero a minha sessão</a>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div>
+      <p class="tag">Sessão Do Caos ao Leve</p>
+      <h1>Do caos ao leve <span>em uma sessão</span></h1>
+      <p class="slogan">Para quando o caos aperta e você precisa de estrutura agora.</p>
+      <p class="lead">Em 60 minutos, a gente olha o que está na sua mesa, escolhe o que vem primeiro e começa a desenhar um plano possível, a partir dos seus valores e inegociáveis.</p>
+      <p class="para">Para quem está no meio do caos e precisa respirar.</p>
+      <ul class="fichas" aria-label="Formato da sessão">
+        <li>Individual e online</li><li>60 min</li><li>Primeiros passos</li><li>Ferramentas do Anti-Caos</li>
+      </ul>
+      <div class="cta">
+        <a class="btn" href="#oferta">Quero a minha sessão</a>
+        <span class="selo"><b>R$ 480</b> · € 80</span>
+      </div>
+    </div>
+    <figure class="foto" style="margin:0">
+      <img src="marina-caos.jpg" alt="Marina Rondon sorrindo à mesa, com o planejamento à frente">
+    </figure>
+  </section>
+
+  <section class="faixa papel">
+    <div class="miolo">
+      <p class="olho">Quando estamos no caos</p>
+      <h2>Fazemos demais. Descansamos de menos. <span class="marca">E nos abandonamos no caminho.</span></h2>
+      <ul class="tres-linhas">
+        <li>A lista nunca acaba e tudo é urgente.</li>
+        <li>Você se encaixa no tempo que sobra.</li>
+        <li>Descansa só quando acabar (e nunca acaba).</li>
+      </ul>
+      <p class="pergunta">Como construir o seu projeto de vida para uma produtividade que gere bem-estar, e não esgotamento?</p>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <div class="miolo">
+      <p class="olho">Como funciona</p>
+      <h2>Três passos, <span class="marca">uma sessão</span></h2>
+      <p class="frase">Planejamento é proteção do caos, de quem você quer ser e das extravagâncias.</p>
+      <div class="momentos">
+        <div class="momento"><h3>Mapa do caos</h3><p>O que está na sua mesa agora: projetos, papéis e pendências.</p></div>
+        <div class="momento"><h3>O essencial</h3><p>O que vem primeiro e o que pode esperar.</p></div>
+        <div class="momento"><h3>O plano do leve</h3><p>Os primeiros passos de um plano possível, com você dentro da agenda.</p></div>
+      </div>
+      <div class="sai">
+        <div>
+          <h3>Você sai com os 3 elementos da produtividade</h3>
+          <ul class="checks">
+            <li><span><b>Clareza para escolher.</b> Saber o seu sim facilita o não.</span></li>
+            <li><span><b>Produção para agir.</b> O grande objetivo dividido em passos, e os passos em tarefas.</span></li>
+            <li><span><b>Progresso para avançar.</b> Tarefas de progresso, não só de check na lista.</span></li>
+          </ul>
+        </div>
+        <div class="material"><b>E depois da sessão</b>ferramentas do Anti-Caos para você adaptar: listas por projeto e rotina semanal.</div>
+      </div>
+      <p class="ponte" style="margin-top:24px">Cada sessão parte do seu caos. Conforme o que aparecer, a conversa pode passar pela sua semana, pela sua energia, pelos seus limites e por quem pode te ajudar.</p>
+    </div>
+  </section>
+
+  <section class="faixa papel">
+    <div class="miolo">
+      <p class="olho">Quem já fez</p>
+      <h2>Caber todas as versões <span class="marca">sem abandonar os valores.</span></h2>
+      <div class="depos dois">
+        <figure class="depo"><blockquote>“Esse mês estava com uma agenda insana de eventos e coisas incríveis, mas já cheguei pensando que ia ser um caos e exaustivo! Lá vou eu de novo sentar com a Marina e organizar a agenda para caber todas as minhas versões sem abandonar os valores que me direcionam! Sempre de mão dada com ela vou muito mais longe!”</blockquote><figcaption>Cliente</figcaption></figure>
+        <figure class="depo"><blockquote>“Hoje o planejado foi caos: filho passou mal na escola, atropelou a agenda. Antes de enlouquecer, parei e pensei: o que é prioridade pra mim? Então cuidei do filho, de mim, e depois fui ver o resto!”</blockquote><figcaption>Cliente</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa oferta-faixa" id="oferta">
+    <div class="miolo">
+      <p class="olho">Investimento</p>
+      <h2>Eu quero a minha sessão</h2>
+      <div class="oferta">
+        <div class="preco">
+          <p class="valor">R$ 480</p>
+          <p class="obs">Fora do Brasil: € 80. Pagamento no agendamento, para reservar a sua vaga.</p>
+          <a class="btn" href="https://wa.me/message/5CONS7NKESFID1" target="_blank" rel="noopener">Quero garantir pelo WhatsApp</a>
+          <p class="ponte">Quer ir além depois? A sessão é a porta para o <a href="https://arquiteturadevida.github.io/anti-caos/" target="_blank" rel="noopener">Anti-Caos</a> e para a Mentoria.</p>
+        </div>
+        <div class="passos">
+          <h3>Como garantir</h3>
+          <ol>
+            <li>Você me chama no WhatsApp (+351 913 720 165) e faz o pagamento.</li>
+            <li>Eu te envio o link para agendar a sessão.</li>
+            <li>Depois do encontro, você recebe as ferramentas do Anti-Caos para adaptar.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa papel fecho">
+    <div class="miolo">
+      <h2>Sem planejamento, você reage. <em>Com planejamento, você escolhe.</em></h2>
+      <div class="cta"><a class="btn" href="https://wa.me/message/5CONS7NKESFID1" target="_blank" rel="noopener">Quero a minha sessão</a></div>
+      <p class="assina">Vamos juntas construir o leve em meio ao caos!<br>Marina Rondon · Arquiteta de Vida</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><span>@marinarondon</span><span>@arquiteturadevida.marinarondon</span><a href="https://www.arquiteturadevida.com" target="_blank" rel="noopener">arquiteturadevida.com</a></footer>
+
+</body>
+</html>
